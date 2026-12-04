@@ -35,8 +35,11 @@
     "ts-node": "^10.7.0",
     "typescript": "^5.9.2",
     "vite": "^7.3.6",
-    "vitest": "^3.2.6",
+    "vitest": "^5.1.2",
     "vue-eslint-parser": "^10.2.0",
     "vue-tsc": "^3.0.6"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
   }
 }
